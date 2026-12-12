@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "payload": {
+    "product": "daftar-teacher",
+    "version": "1.0.0",
+    "notes_ar": "أول إصدار من دفتر المدرّس.",
+    "download_url": "https://dftar.github.io/",
+    "mandatory": false,
+    "published": "2026-12-10"
+  },
+  "signature": "N-PF3pJvoI8UiM-5dh9pBbQh5tXowbFt2S0g2vDe7nv75Uvzv-PxPHJvEmT1vz3Lbfb70tQ6tfbhwxrvP_N51mkey_TbGmkfpyD4k1dTasdwavnzVLTsBBrfhzlZRjHDXVh1nHyQTmsYKZcx-E8CIDnzbafm_axYUO3bXff_i_C6vFQyPKAz7IODo6psj6_DIZ-__HcE85Cve6p-tFuxBfOtETGZczJE4qbctlVccYzCKE4tBTHb4jC0mzpMD8M2s5Ca_gmLlQyJDBhcSLJk1FNyElYik15xoqL8HP7IuvW4yHSrWWHUFAGrYHWn5v9KRw07C7OMaN8AeY_0E5FSpwETVbeyX_zaLuYrxcQsA70IlKt07oAKGUKNkLxgazO-qYsVwq3fsmvW6uUFZgThtcUSLuczKw9VrZxLznsqJOZZAE7R8pgRAWvmNsApiEMqAbSJfPjVF85cORD1nCCgRH-CEvfOx-vu5K4pCw_fmwRwiqMZq5BbI4w_a9MVMtxP"
+}

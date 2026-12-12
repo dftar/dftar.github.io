@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "payload": {
+    "product": "daftar-teacher",
+    "version": "1.0.2",
+    "notes_ar": "تحديث دفتر المدرّس 1.0.2. نزّل المثبّت واقفل البرنامج قبل تشغيله.",
+    "download_url": "https://dftar.github.io/downloads/Daftar-Teacher-Setup-1.0.2.exe",
+    "mandatory": false,
+    "published": "2026-12-13",
+    "installer_sha256": "b7cfc009d218585f3f4fc65dee54faf97ebc6ee556fa4c843dc054cdabe952df",
+    "installer_size": 10141152
+  },
+  "signature": "IcmTT_m-_9fzH510e9ds4SOVQfsiD6M8oTw_3icre4qNmv1d4lt6RaYRqBc5b6obA3Zd4CH8-lavivKAXv3I2C4fLIzPnJTHFGr5F7O__HxeM5NeZsEKtQi5EpoPsBZJOziDat3IHJ_dvfDvOiaIXpbPnRO7-N0q3jvCNTbUsKrymNvP6ACxlVFyFgKwLo6Hj9XScqIPCjSIJNL0TrrXjHBJFaWu43VvFL5T8YI9Yd8BdUeauAAtsTnafsftyfQak7uj0qseP9RzmRduBxBNdc2AxZBXpKYq_Bqs6j59SCeGxZmRSvoUEq_0_txhjaSGz5URPmdDoErBvCnp4dZaTHBz5Ik6tv_1jamXZAvfSnd4N1DJWNButRh3ZMc_709dRzixqL6EeEKcjq4yuAhOrgndlHfo0W3QEak58YDVHQPMXY-wRJQ3OR7wRwIkQNYswsT9_s3-AqWIOerdc1J8WvJxHaHeAkURKViLCcyRzXl3Q8YD8h3fHZ6q0qe0GdVu"
+}
