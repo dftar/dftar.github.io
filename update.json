@@ -2,11 +2,11 @@
   "format": 1,
   "payload": {
     "product": "daftar-teacher",
-    "version": "1.0.0",
-    "notes_ar": "أول إصدار من دفتر المدرّس.",
-    "download_url": "https://dftar.github.io/",
+    "version": "1.0.2",
+    "notes_ar": "تحديث دفتر المدرّس 1.0.2. نزّل المثبّت واقفل البرنامج قبل تشغيله.",
+    "download_url": "https://dftar.github.io/downloads/Daftar-Teacher-Setup-1.0.2.exe",
     "mandatory": false,
-    "published": "2026-12-10"
+    "published": "2026-12-13"
   },
-  "signature": "N-PF3pJvoI8UiM-5dh9pBbQh5tXowbFt2S0g2vDe7nv75Uvzv-PxPHJvEmT1vz3Lbfb70tQ6tfbhwxrvP_N51mkey_TbGmkfpyD4k1dTasdwavnzVLTsBBrfhzlZRjHDXVh1nHyQTmsYKZcx-E8CIDnzbafm_axYUO3bXff_i_C6vFQyPKAz7IODo6psj6_DIZ-__HcE85Cve6p-tFuxBfOtETGZczJE4qbctlVccYzCKE4tBTHb4jC0mzpMD8M2s5Ca_gmLlQyJDBhcSLJk1FNyElYik15xoqL8HP7IuvW4yHSrWWHUFAGrYHWn5v9KRw07C7OMaN8AeY_0E5FSpwETVbeyX_zaLuYrxcQsA70IlKt07oAKGUKNkLxgazO-qYsVwq3fsmvW6uUFZgThtcUSLuczKw9VrZxLznsqJOZZAE7R8pgRAWvmNsApiEMqAbSJfPjVF85cORD1nCCgRH-CEvfOx-vu5K4pCw_fmwRwiqMZq5BbI4w_a9MVMtxP"
+  "signature": "MfUc_tMdojJrwLcuzR0ytwLYzUb_0afOaChge6_LY48rJoO4yWRSbPhzNNaIhDRPN6-evI2G23Je-IClDRZuaLqSxysTFgmq2sZPTYn3X-q8bWf7kApgpJ_bkGgX9S0GgDXN6Tj9e6p_DtnPF_QCWR1n9T_xOWWReQKlz45plb3CQnU0272jyDvcvkkxFLSrK26AGt8x6zyoBShzzFMGjM1qeg3UJ32yqW1vYhcVCA_BBFPMhpeybI8t7O85mLhA6ds8MMNapNLnECub7es5J3jL0Z60M-BXumoeGqUbeakP2JaxTysl9paGIaSktHcDjOUvNKchwzd6as7ZTSdVRxO_WlWpLsFMiqk1NKG3-SC3xZ86927kHlrGuhBhZBRN8C0Ts4bjc1tdpak_cBZaYWtagWAnf7G-3Ti2JY8AIg3GxrTf5IUNkCeDHis610NRi3ayJObymfx4lBOyALPx5n5yxxJhzphz0CeAMHjY-UJjudxs_y5fFC7xjALYtQ1t"
 }
