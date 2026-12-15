@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>تسجيل الطلاب · دفتر المدرس</title>
@@ -12,12 +12,24 @@
 </head>
 <body>
 <main>
-<h1>تسجيل الطلاب</h1>
+<header class="top">
+<div class="badge" id="badge" aria-hidden="true">✎</div>
+<div><h1 id="title">تسجيل الطلاب</h1><p id="subject" hidden></p></div>
+</header>
 <section id="ok" hidden>
-<p>كود المدرّس</p>
-<div class="code" id="code"></div>
+<p class="intro" id="intro">اكتب بياناتك مرة واحدة، والمدرّس هيراجعها ويسجّلك عنده. جهّز كارت الطالب جنبك.</p>
+<p class="small">كود المدرّس: <bdi id="code" dir="ltr"></bdi></p>
 <p id="wait">فورم التسجيل الأونلاين لسه مش متاح للمدرّس ده. اسأل المدرّس أو المساعد عن طريقة التسجيل، وقول لهم الكود ده.</p>
-<p id="go" hidden>بنفتحلك فورم التسجيل…</p>
+<form id="form" hidden>
+<div id="fields"></div>
+<p class="small">علامة * معناها خانة إجبارية. بياناتك بتروح للمدرّس بتاعك عشان يسجّلك عنده.</p>
+<button id="send">ابعت التسجيل</button>
+<p id="say" role="status" hidden></p>
+</form>
+<div id="done" hidden>
+<p class="good">طلبك وصل للمدرّس وهيراجعه.</p>
+<button id="again" type="button">سجّل طالب تاني</button>
+</div>
 </section>
 <section id="bad">
 <p>الكود مش صحيح. صوّر الكود (QR) اللي على الكارت تاني، أو اسأل المدرّس.</p>
