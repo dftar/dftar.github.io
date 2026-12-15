@@ -15,6 +15,7 @@ footer{margin-top:18px;font-size:.9rem}
 .top p{margin:0;color:#fff;font-weight:600}
 .badge{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;color:var(--brand);font-size:1.6rem;font-weight:700}
 .intro{color:var(--ink)}
+.must{color:#C81E1E;font-weight:700}
 .hint{display:block;margin:0 0 6px;color:var(--soft);font-size:.9rem;line-height:1.5}
 body[data-tone="1"]{--brand:#0B6B5B}body[data-tone="2"]{--brand:#7A3E9D}body[data-tone="3"]{--brand:#9A3412}
 body[data-tone="4"]{--brand:#0E6078}body[data-tone="5"]{--brand:#9D2150}

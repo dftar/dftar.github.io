@@ -16,8 +16,14 @@ function make(tag, props, ...inside) {
   return node;
 }
 function caption(text, required) {
-  return make("span", {className: "cap", textContent: text + (required ? " *" : " (اختياري)")});
+  return make("span", {className: "cap"}, text, required ? make("span", {className: "must", textContent: " *"}) : " (اختياري)");
 }
+// Arabic and Persian digits become 0-9, and the marks phones add between digits go away.
+function latin(text) {
+  return text.replace(/[٠-٩]/g, c => c.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, c => c.charCodeAt(0) - 0x6f0)
+    .replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, "");
+}
+const tidy = {phone: text => latin(text).replace(/[\s().\u2010-\u2015-]/g, ""), number: text => latin(text).replace(/\s/g, ""), card: text => latin(text).replace(/\s/g, "")};
 function hint(text) { return text ? make("small", {className: "hint", textContent: text}) : ""; }
 function field(name, text, required, props, help) {
   return make("label", {}, caption(text, required), hint(help), make("input", Object.assign({name, required, maxLength: 150, autocomplete: "off"}, props)));
@@ -32,7 +38,8 @@ function question(q) {
   if (q.kind === "choice") return select(name, q.label, q.required, q.options, "اختار إجابة واحدة.");
   if (q.kind === "yesno") return select(name, q.label, q.required, ["أيوه", "لأ"], "اختار أيوه أو لأ.");
   const props = q.kind === "number" ? {inputMode: "numeric"} : q.kind === "phone" ? {inputMode: "tel", dir: "ltr"} : {};
-  const help = q.kind === "number" ? "اكتب رقم بس." : q.kind === "phone" ? "رقم موبايل ١١ رقم ويبدأ بـ 01." : "سؤال من المدرّس. اكتب إجابتك.";
+  const digits = " الأرقام عربي أو إنجليزي.";
+  const help = q.kind === "number" ? "اكتب رقم بس." + digits : q.kind === "phone" ? "رقم موبايل ١١ رقم ويبدأ بـ 01." + digits : "سؤال من المدرّس. اكتب إجابتك.";
   return field(name, q.label, q.required, props, help);
 }
 
@@ -98,8 +105,8 @@ function draw() {
   const box = $("fields");
   const tel = {inputMode: "tel", dir: "ltr", placeholder: "01xxxxxxxxx"};
   box.replaceChildren(
-    field("name", "اسم الطالب", true, {}, "الاسم ثلاثي أو رباعي زي المدرسة."),
-    field("phone", "موبايل الطالب", true, tel, "١١ رقم ويبدأ بـ 01."),
+    field("name", "اسم الطالب", true, {}, "الاسم ثلاثي أو رباعي، بالعربي أو بالإنجليزي."),
+    field("phone", "موبايل الطالب", true, tel, "١١ رقم ويبدأ بـ 01. الأرقام عربي أو إنجليزي."),
     field("guardian", "موبايل ولي الأمر", true, tel, "رقم الأب أو الأم. المدرّس بيتواصل عليه بخصوص الحضور والدرجات."),
     field("guardian2", "موبايل ولي أمر تاني", false, tel, "رقم احتياطي لو الأول مردّش."),
     form.grades.length ? select("grade", "الصف الدراسي", true, form.grades, "اختار صفك السنة دي.")
@@ -113,7 +120,10 @@ function draw() {
 async function send(event) {
   event.preventDefault();
   const data = {op: "submit", id: request, code, answers: {}};
-  for (const [key, value] of new FormData($("form"))) {
+  const kinds = {phone: "phone", guardian: "phone", guardian2: "phone", card: "card"};
+  for (const q of form.questions) kinds["q" + q.id] = q.kind;
+  for (const [key, typed] of new FormData($("form"))) {
+    const value = Object.hasOwn(tidy, kinds[key]) ? tidy[kinds[key]](typed) : typed;
     if (/^q[0-9]+$/.test(key)) data.answers[key.slice(1)] = value; else data[key] = value;
   }
   $("send").disabled = true; $("say").hidden = false; $("say").textContent = "بنبعت بياناتك…";
