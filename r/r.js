@@ -107,7 +107,7 @@ function draw() {
   box.replaceChildren(
     field("name", "اسم الطالب", true, {}, "الاسم ثلاثي أو رباعي، بالعربي أو بالإنجليزي."),
     field("phone", "موبايل الطالب", true, tel, "١١ رقم ويبدأ بـ 01. الأرقام عربي أو إنجليزي."),
-    field("guardian", "موبايل ولي الأمر", true, tel, "رقم الأب أو الأم. المدرّس بيتواصل عليه بخصوص الحضور والدرجات."),
+    field("guardian", "موبايل ولي الأمر", true, tel, "رقم الأب أو الأم."),
     field("guardian2", "موبايل ولي أمر تاني", false, tel, "رقم احتياطي لو الأول مردّش."),
     form.grades.length ? select("grade", "الصف الدراسي", true, form.grades, "اختار صفك السنة دي.")
       : field("grade", "الصف الدراسي", true, {maxLength: 100}, "مثال: الصف الأول الثانوي."),
