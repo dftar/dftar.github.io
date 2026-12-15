@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "payload": {
+    "product": "daftar-teacher",
+    "version": "1.0.3",
+    "notes_ar": "• تفعيل أونلاين من جوه البرنامج\n• فورم تسجيل أونلاين للطلاب باسمك ومادتك\n• طباعة كارنيهات فيها QR وباركود ورقم\n• امتحان واحد لأكتر من مجموعة أو سنتر\n• جرس تنبيهات ودليل «إزاي أبدأ؟»",
+    "download_url": "https://dftar.github.io/downloads/Daftar-Teacher-Setup-1.0.3.exe",
+    "mandatory": false,
+    "published": "2026-12-15",
+    "installer_sha256": "e51102aa1ebd52bdd720bc5aea1c9a3e56baf205feb497c735aeff7bc0e2d306",
+    "installer_size": 10316593
+  },
+  "signature": "kne7DZwTBZw0gWgGWSvQ2-XmmvCbG25Xk1_HpfZdkbMeM8o53FXH2hrg1bnPOIYKlFfsXLkEz8KAOhwgjCi5P41cqDLJVIh29Be7aMLrDb11Ui0d9QOgOy2JdjBL9d6HPi10pDnamDZRwvvjf49l7v6qO3yJawyTyoSAgVhUCKd2wmja49KqQz7PUmjllUy2Q8FkYByorpzQ1AdxvtEk3EjNFBxdUITx5fPFgDQ77iWVPqafMPtbQnDClEPFqnnuLE-WSyhe8XzsLtjdnCzJcxEbuaiIVLhHfukp62Bc9SSJYJByhyO1ECvB3V_ExX7Lh9rDbseP-e9Wt6zjHrxlOyVv0NYckCRhmNa9h6F1kpBDFW3xiot-Ch_j1Fa91LLXxwZoa9bhmkwUAA3RFoMUWAJxHcPecW5S7eyRoOgZPXIuausV_1KhQUCoi9Tp1__BVBBLfMzC80Y_OdmB0Fr05WXsX7bIyumA1hikuari4Rt65BcMEIpIgNVgtPqfVcXJ"
+}
